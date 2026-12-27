@@ -2,12 +2,13 @@ import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAKe5fZfnh7UJLmFf60yoJxKE8YAp49gSU",
-  authDomain: "prephub-ai.firebaseapp.com",
-  projectId: "prephub-ai",
-  storageBucket: "prephub-ai.firebasestorage.app",
-  messagingSenderId: "1073321126355",
-  appId: "1:1073321126355:web:03adef2c064333d8b5e726"
+  apiKey: "AIzaSyBTmEqQ7ro81SH9FPZMb7mB4UTIE6KB6O4",
+  authDomain: "prephub-ainew.firebaseapp.com",
+  projectId: "prephub-ainew",
+  storageBucket: "prephub-ainew.firebasestorage.app",
+  messagingSenderId: "104540409220",
+  appId: "1:104540409220:web:a292eda6c17c815e6de1d1",
+  measurementId: "G-9KHF8DZVD9"
 };
 
 const app = initializeApp(firebaseConfig);
