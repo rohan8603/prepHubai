@@ -8,6 +8,12 @@ function SubjectDetails() {
   const subject = subjects.find((s) => String(s.id) === String(subjectId));
   const content = subjectContent?.[subjectId];
 
+  const bookmark = () => {
+    const saved = JSON.parse(localStorage.getItem("bookmarks")) || [];
+    if (!saved.includes(subjectId)) localStorage.setItem("bookmarks", JSON.stringify([...saved, subjectId]));
+    alert("Saved to Bookmarks ✅");
+  };
+
   const markComplete = () => {
     const completed =
       JSON.parse(localStorage.getItem("completedSubjects")) || [];
@@ -25,9 +31,10 @@ function SubjectDetails() {
     return <h1>Subject not found</h1>;
   }
 
-  const pdfs = content?.pdfs || [];
-  const videos = content?.videos || [];
-  const pyq = content?.pyq || [];
+  const real = (list = []) => list.filter((x) => x.link && !x.link.includes("your-link.com"));
+  const pdfs = real(content?.pdfs);
+  const videos = real(content?.videos);
+  const pyq = real(content?.pyq);
 
   return (
     <div className="space-y-8">
@@ -47,6 +54,9 @@ function SubjectDetails() {
           className="mt-6 bg-green-500 hover:bg-green-600 text-white px-7 py-3 rounded-2xl font-bold"
         >
           ✅ Mark as Complete
+        </button>
+        <button onClick={bookmark} className="mt-6 ml-3 border px-7 py-3 rounded-2xl font-bold">
+          🔖 Bookmark
         </button>
       </section>
 

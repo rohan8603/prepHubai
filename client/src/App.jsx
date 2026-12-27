@@ -1,4 +1,3 @@
-
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
@@ -17,25 +16,22 @@ import Placement from "./pages/Placement";
 import AIAssistant from "./pages/AIAssistant";
 import Login from "./pages/Login";
 import Profile from "./pages/Profile";
+import Bookmarks from "./pages/Bookmarks";
 
 function App() {
   return (
     <BrowserRouter>
       <div className="min-h-screen bg-[#f5f7fb]">
-
         <Sidebar />
 
         <div className="lg:ml-72">
-
           <Navbar />
 
           <main className="max-w-7xl mx-auto px-4 py-8">
-
             <Routes>
-              {/* Home */}
+
               <Route path="/" element={<Home />} />
 
-              {/* University Routes */}
               <Route
                 path="/universities"
                 element={<Universities />}
@@ -66,19 +62,19 @@ function App() {
                 element={<SubjectDetails />}
               />
 
-              {/* Placement */}
+              <Route path="/bookmarks" element={<Bookmarks />} />
+              <Route path="*" element={<p>Page not found.</p>} />
+
               <Route
                 path="/placement"
                 element={<Placement />}
               />
 
-              {/* Login */}
               <Route
                 path="/login"
                 element={<Login />}
               />
 
-              {/* Protected Profile */}
               <Route
                 path="/profile"
                 element={
@@ -88,7 +84,6 @@ function App() {
                 }
               />
 
-              {/* Protected AI Assistant */}
               <Route
                 path="/ai-assistant"
                 element={
@@ -99,11 +94,9 @@ function App() {
               />
 
             </Routes>
-
           </main>
 
           <Footer />
-
         </div>
       </div>
     </BrowserRouter>

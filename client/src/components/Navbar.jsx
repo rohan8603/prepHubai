@@ -35,13 +35,13 @@ function Navbar() {
 
     <nav className="bg-white shadow-lg border-b sticky top-0 z-50">
 
-      <div className="max-w-7xl mx-auto px-5 py-4 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-5 py-4 flex flex-wrap gap-3 items-center justify-between">
 
         <Link to="/" className="text-3xl font-extrabold text-blue-700">
           PrepHub AI 🚀
         </Link>
 
-        <div className="flex items-center gap-5">
+        <div className="flex flex-wrap items-center gap-5">
 
           <NavLink to="/" className="font-semibold text-gray-700 hover:text-blue-600">
             Home
@@ -55,17 +55,25 @@ function Navbar() {
             Placement
           </NavLink>
 
+          <NavLink to="/ai-assistant" className="font-semibold text-gray-700 hover:text-blue-600 lg:hidden">
+            AI Assistant
+          </NavLink>
+
+          <NavLink to="/bookmarks" className="font-semibold text-gray-700 hover:text-blue-600 lg:hidden">
+            Bookmarks
+          </NavLink>
+
           <NavLink to="/profile" className="font-semibold text-gray-700 hover:text-blue-600">
             Profile
           </NavLink>
 
-          {user || storedUser ? (
+          {user ? (
 
             <div className="flex items-center gap-3">
 
               <div className="bg-blue-50 text-blue-700 px-4 py-2 rounded-xl font-bold">
 
-                👋 {storedUser?.name || user?.displayName}
+                👋 {user.displayName || storedUser?.name || user.email}
 
               </div>
 

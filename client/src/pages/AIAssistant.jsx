@@ -24,7 +24,7 @@ function AIAssistant() {
     setLoading(true);
 
     try {
-      const res = await fetch("https://prephubai.onrender.com/chat", {
+      const res = await fetch(`${import.meta.env.VITE_API_URL || "https://prephubai.onrender.com"}/chat`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -36,11 +36,8 @@ function AIAssistant() {
         }),
       });
 
-      if (!res.ok) {
-        throw new Error("Server Error");
-      }
-
       const data = await res.json();
+      if (!res.ok && !data.reply) throw new Error("Server Error");
 
       setMessages((prev) => [
         ...prev,
@@ -127,7 +124,7 @@ function AIAssistant() {
               )}
 
               <div
-                className={`max-w-[80%] px-5 py-3 rounded-3xl shadow-sm leading-relaxed ${
+                className={`max-w-[80%] whitespace-pre-wrap px-5 py-3 rounded-3xl shadow-sm leading-relaxed ${
                   msg.sender === "user"
                     ? "bg-blue-600 text-white rounded-br-sm"
                     : "bg-white text-gray-800 border rounded-bl-sm"
