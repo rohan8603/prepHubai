@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://prep-hubai.vercel.app/sitemap.xml
