@@ -1,6 +1,7 @@
 {
   "dependencies": {
     "dotenv": "^17.4.2",
+    "firebase": "^13.5.1",
     "react-router-dom": "^7.14.1"
   }
 }
