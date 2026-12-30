@@ -17,6 +17,7 @@ import AIAssistant from "./pages/AIAssistant";
 import Login from "./pages/Login";
 import Profile from "./pages/Profile";
 import Bookmarks from "./pages/Bookmarks";
+import Papers from "./pages/Papers";
 
 function App() {
   return (
@@ -29,51 +30,17 @@ function App() {
 
           <main className="max-w-7xl mx-auto px-4 py-8">
             <Routes>
-
               <Route path="/" element={<Home />} />
-
-              <Route
-                path="/universities"
-                element={<Universities />}
-              />
-
-              <Route
-                path="/branches/:universityId"
-                element={<Branches />}
-              />
-
-              <Route
-                path="/courses/:branchId"
-                element={<Courses />}
-              />
-
-              <Route
-                path="/semesters/:courseId"
-                element={<Semesters />}
-              />
-
-              <Route
-                path="/subjects/:courseId/:semesterNumber"
-                element={<Subjects />}
-              />
-
-              <Route
-                path="/subject/:subjectId"
-                element={<SubjectDetails />}
-              />
-
+              <Route path="/universities" element={<Universities />} />
+              <Route path="/branches/:universityId" element={<Branches />} />
+              <Route path="/courses/:branchId" element={<Courses />} />
+              <Route path="/semesters/:courseId" element={<Semesters />} />
+              <Route path="/subjects/:courseId/:semesterNumber" element={<Subjects />} />
+              <Route path="/subject/:subjectId" element={<SubjectDetails />} />
+              <Route path="/papers" element={<Papers />} />
               <Route path="/bookmarks" element={<Bookmarks />} />
-              <Route path="*" element={<p>Page not found.</p>} />
-
-              <Route
-                path="/placement"
-                element={<Placement />}
-              />
-
-              <Route
-                path="/login"
-                element={<Login />}
-              />
+              <Route path="/placement" element={<Placement />} />
+              <Route path="/login" element={<Login />} />
 
               <Route
                 path="/profile"
@@ -93,6 +60,7 @@ function App() {
                 }
               />
 
+              <Route path="*" element={<p>Page not found.</p>} />
             </Routes>
           </main>
 
