@@ -96,7 +96,7 @@ export const subjects = [
   // 7th Semester
   { id: "29", courseName: "CSE", semesterNumber: 7, name: "SOFTWARE ARCHITECTURES" },
   { id: "30", courseName: "CSE", semesterNumber: 7, name: "BIG DATA" },
-  { id: "31", courseName: "CSE", semesterNumber: 7, name: "CRYPTOGRAPHY AND INFORMATION SECURITY" },
+  { id: "31", courseName: "CSE", semesterNumber: 7, name: "DATA MINING AND DATA WAREHOUSING" },
 
   // 8th Semester
   { id: "32", courseName: "CSE", semesterNumber: 8, name: "INTERNET OF THINGS" },
@@ -109,15 +109,12 @@ export const subjectContent = {
 
   1: {
     notes: "Mathematics-1 notes available.",
-    pdfs: [{ title: "Mathematics PDF", link: "https://your-link.com/math1.pdf" }],
-    videos: [{ title: "Mathematics Lecture", link: "https://youtube.com/playlist?list=PLg2LVpcRrOF6-vZw95tkkBxbDQ1_Dwn_Y&si=awbMulAiydaT_m-s" }],
+   pdfs: [{ title: "Mathematics PDF", link: "" }],
+   videos: [{ title: "Mathematics Lecture", link: "https://youtube.com/playlist?list=PLg2LVpcRrOF6-vZw95tkkBxbDQ1_Dwn_Y&si=IV3djOwvAxr5JAEv" }],
     pyq: [
-            { year: "2021", link: "https://your-link.com/math1-2021.pdf" },
-            { year: "2022", link: "https://your-link.com/math1-2022.pdf" },
-            { year: "2023", link: "https://your-link.com/math1-2023.pdf" },
-            { year: "2024", link: "https://your-link.com/math1-2024.pdf" },
-            { year: "2025", link: "https://your-link.com/math1-2025.pdf" }
-          ]
+      { year: "2024", link: "YAHAN_2024_KA_LINK" },
+      { year: "2025", link: "YAHAN_2025_KA_LINK" },
+    ],
   },
 
   2: {

@@ -63,6 +63,10 @@ function Navbar() {
             Bookmarks
           </NavLink>
 
+          <NavLink to="/papers" className="font-semibold text-gray-700 hover:text-blue-600 lg:hidden">
+            Papers
+          </NavLink>
+
           <NavLink to="/profile" className="font-semibold text-gray-700 hover:text-blue-600">
             Profile
           </NavLink>
